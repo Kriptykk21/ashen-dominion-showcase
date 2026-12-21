@@ -36,4 +36,4 @@ Map generation and 3D visuals.
 Unity 3D · C# · Git
 
 ## Contact
-Mihály Fábrik · misi.fabrik.21@gmail.com · [LinkedIn](https://www.linkedin.com/in/mihály-fábrik-542b6033a/) · [GitHub](https://github.com/Kriptykk21)
+Mihály Fábrik · misi.fabrik.21@gmail.com · [LinkedIn](https://www.linkedin.com/in/mihaly-fabrik-dev/) · [GitHub](https://github.com/Kriptykk21)
